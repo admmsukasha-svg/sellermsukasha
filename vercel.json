@@ -1,37 +1,141 @@
 {
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "https://sellermsukasha-backend.vercel.app/api/$1" },
-    { "source": "/login", "destination": "/pages/login.html" },
-    { "source": "/register", "destination": "/pages/register.html" },
-    { "source": "/about", "destination": "/pages/about.html" },
-    { "source": "/contact", "destination": "/pages/contact.html" },
-    { "source": "/become-seller", "destination": "/pages/become-seller.html" },
-    { "source": "/start-selling", "destination": "/pages/start-selling.html" },
-    { "source": "/seller-policies", "destination": "/pages/seller-policies.html" },
-    { "source": "/privacy-policy", "destination": "/pages/privacy-policy.html" },
-    { "source": "/terms-conditions", "destination": "/pages/terms-conditions.html" },
-    { "source": "/refund-policy", "destination": "/pages/refund-policy.html" },
-    { "source": "/commission-fees", "destination": "/pages/commission-fees.html" },
-    { "source": "/seller-support", "destination": "/pages/seller-support.html" },
-    { "source": "/sellers", "destination": "/pages/sellers.html" },
-    { "source": "/dashboard", "destination": "/pages/seller-dashboard.html" },
-    { "source": "/products", "destination": "/pages/products.html" },
-    { "source": "/add-product", "destination": "/pages/add-product.html" },
-    { "source": "/orders", "destination": "/pages/orders.html" },
-    { "source": "/bulk-orders", "destination": "/pages/bulk-orders.html" },
-    { "source": "/payments", "destination": "/pages/payments.html" },
-    { "source": "/profile", "destination": "/pages/profile.html" },
-    { "source": "/settings", "destination": "/pages/settings.html" },
-    { "source": "/messages", "destination": "/pages/messages.html" },
-    { "source": "/analytics", "destination": "/pages/analytics.html" },
-    { "source": "/notifications", "destination": "/pages/notifications.html" },
-    { "source": "/security", "destination": "/pages/security.html" },
-    { "source": "/commission", "destination": "/pages/commission.html" },
-    { "source": "/logout", "destination": "/pages/logout.html" },
-    { "source": "/msukasha-admin-control", "destination": "/pages/admin.html" },
-    { "source": "/admin-approvals", "destination": "/pages/approvals.html" },
-    { "source": "/admin-users", "destination": "/pages/users.html" },
-    { "source": "/admin-database", "destination": "/pages/database.html" },
-    { "source": "/", "destination": "/index.html" }
+    {
+      "source": "/api/(.*)",
+      "destination": "https://sellermsukasha-backend.vercel.app/api/$1"
+    },
+    {
+      "source": "/login",
+      "destination": "/pages/login.html"
+    },
+    {
+      "source": "/register",
+      "destination": "/pages/register.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/pages/about.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/pages/contact.html"
+    },
+    {
+      "source": "/become-seller",
+      "destination": "/pages/become-seller.html"
+    },
+    {
+      "source": "/start-selling",
+      "destination": "/pages/start-selling.html"
+    },
+    {
+      "source": "/seller-policies",
+      "destination": "/pages/seller-policies.html"
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/pages/privacy-policy.html"
+    },
+    {
+      "source": "/terms-conditions",
+      "destination": "/pages/terms-conditions.html"
+    },
+    {
+      "source": "/refund-policy",
+      "destination": "/pages/refund-policy.html"
+    },
+    {
+      "source": "/commission-fees",
+      "destination": "/pages/commission-fees.html"
+    },
+    {
+      "source": "/seller-support",
+      "destination": "/pages/seller-support.html"
+    },
+    {
+      "source": "/sellers",
+      "destination": "/pages/sellers.html"
+    },
+    {
+      "source": "/dashboard",
+      "destination": "/pages/seller-dashboard.html"
+    },
+    {
+      "source": "/products",
+      "destination": "/pages/products.html"
+    },
+    {
+      "source": "/add-product",
+      "destination": "/pages/add-product.html"
+    },
+    {
+      "source": "/orders",
+      "destination": "/pages/orders.html"
+    },
+    {
+      "source": "/bulk-orders",
+      "destination": "/pages/bulk-orders.html"
+    },
+    {
+      "source": "/payments",
+      "destination": "/pages/payments.html"
+    },
+    {
+      "source": "/profile",
+      "destination": "/pages/profile.html"
+    },
+    {
+      "source": "/settings",
+      "destination": "/pages/settings.html"
+    },
+    {
+      "source": "/messages",
+      "destination": "/pages/messages.html"
+    },
+    {
+      "source": "/analytics",
+      "destination": "/pages/analytics.html"
+    },
+    {
+      "source": "/notifications",
+      "destination": "/pages/notifications.html"
+    },
+    {
+      "source": "/security",
+      "destination": "/pages/security.html"
+    },
+    {
+      "source": "/commission",
+      "destination": "/pages/commission.html"
+    },
+    {
+      "source": "/logout",
+      "destination": "/pages/logout.html"
+    },
+    {
+      "source": "/msukasha-admin-control",
+      "destination": "/pages/admin.html"
+    },
+    {
+      "source": "/admin-approvals",
+      "destination": "/pages/approvals.html"
+    },
+    {
+      "source": "/admin-users",
+      "destination": "/pages/users.html"
+    },
+    {
+      "source": "/admin-database",
+      "destination": "/pages/database.html"
+    },
+    {
+      "source": "/membership",
+      "destination": "/pages/membership.html"
+    },
+    {
+      "source": "/",
+      "destination": "/index.html"
+    }
   ]
 }
+
